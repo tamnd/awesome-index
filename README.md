@@ -8,7 +8,7 @@
 
 A comprehensive collection of curated lists covering programming, platforms, tools, media, and more, enriched with stars, activity, and commit counts.
 
-*Last updated: 2026-12-07 06:30 UTC*
+*Last updated: 2026-12-08 06:21 UTC*
 
 ## Contents
 
@@ -45,39 +45,39 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Apps](https://github.com/jaywcjlove/awesome-mac) `Swift` | 120.4k | today | 4,192 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. |
-| [Capacitor](https://github.com/riderx/awesome-capacitor) `HTML` | 642 | 3d ago | 245 | 😎 Awesome lists of capacitor plugins. Made by Capgo. |
-| [Home Assistant](https://github.com/frenck/awesome-home-assistant) `Python` | 8.8k | today | 670 | A curated list of amazingly awesome Home Assistant resources. |
-| [Integration](https://github.com/stn1slv/awesome-integration) `Markdown` | 575 | 5d ago | 503 | A curated list of awesome system integration software and resources. |
-| [Omarchy](https://github.com/aorumbayev/awesome-omarchy) `HTML` | 754 | 2d ago | 96 | ⚡A curated list of awesome omarchy resources. |
-| [Open Source Apps](https://github.com/serhii-londar/open-source-mac-os-apps) `JavaScript` | 51.7k | today | 2,767 | 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps. |
-| [Smart TV](https://github.com/vitalets/awesome-smart-tv) | 1.5k | 3d ago | 112 | :zap:A curated list of awesome resources for building Smart TV apps. |
-| [Windows](https://github.com/0pandadev/awesome-windows) | 3.3k | 6d ago | 490 | An awesome & curated list of tools and apps for Windows 10/11. |
+| [Android](https://github.com/JStumpp/awesome-android) | 12.5k | today | 614 | A curated list of awesome Android packages and resources. |
+| [Apps](https://github.com/jaywcjlove/awesome-mac) `Swift` | 120.5k | today | 4,226 |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. |
+| [Capacitor](https://github.com/riderx/awesome-capacitor) `HTML` | 642 | today | 245 | 😎 Awesome lists of capacitor plugins. Made by Capgo. |
+| [Home Assistant](https://github.com/frenck/awesome-home-assistant) `Python` | 8.8k | 1d ago | 670 | A curated list of amazingly awesome Home Assistant resources. |
+| [Integration](https://github.com/stn1slv/awesome-integration) `Markdown` | 575 | 6d ago | 503 | A curated list of awesome system integration software and resources. |
+| [Omarchy](https://github.com/aorumbayev/awesome-omarchy) `HTML` | 758 | 3d ago | 96 | ⚡A curated list of awesome omarchy resources. |
+| [Open Source Apps](https://github.com/serhii-londar/open-source-mac-os-apps) `JavaScript` | 51.7k | today | 2,828 | 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps. |
+| [Raspberry Pi](https://github.com/thibmaek/awesome-raspberry-pi) `Shell` | 17.2k | today | 632 | 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources. |
+| [Smart TV](https://github.com/vitalets/awesome-smart-tv) | 1.5k | 4d ago | 112 | :zap:A curated list of awesome resources for building Smart TV apps. |
+| [Windows](https://github.com/0pandadev/awesome-windows) | 3.3k | 7d ago | 490 | An awesome & curated list of tools and apps for Windows 10/11. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Android](https://github.com/JStumpp/awesome-android) | 12.5k | 14d ago | 613 | A curated list of awesome Android packages and resources. |
-| [AppImage](https://github.com/AppImageCommunity/awesome-appimage) | 622 | 20d ago | 184 | Lovingly crafted AppImage tools and resources. |
-| [Deno](https://github.com/denolib/awesome-deno) | 4.4k | 9d ago | 485 | Curated list of awesome things related to Deno. |
-| [KDE](https://github.com/francoism90/awesome-kde) | 899 | 14d ago | 95 | A curated list of awesome apps, extensions, modules, themes and tools for the KDE Desktop Environment. |
-| [Nix](https://github.com/nix-community/awesome-nix) | 5.6k | 13d ago | 454 | 😎 A curated list of the best resources in the Nix community [maintainer=@cyntheticfox]. |
-| [Raspberry Pi](https://github.com/thibmaek/awesome-raspberry-pi) `Shell` | 17.2k | 25d ago | 631 | 📝 A curated list of awesome Raspberry Pi tools, projects, images and resources. |
-| [Uno Platform](https://github.com/MartinZikmund/awesome-uno-platform) | 82 | 16d ago | 73 | 📖 List of resources for developers building cross-platform .NET apps with Uno Platform. |
+| [AppImage](https://github.com/AppImageCommunity/awesome-appimage) | 623 | 21d ago | 184 | Lovingly crafted AppImage tools and resources. |
+| [Deno](https://github.com/denolib/awesome-deno) | 4.4k | 10d ago | 485 | Curated list of awesome things related to Deno. |
+| [KDE](https://github.com/francoism90/awesome-kde) | 899 | 15d ago | 95 | A curated list of awesome apps, extensions, modules, themes and tools for the KDE Desktop Environment. |
+| [Nix](https://github.com/nix-community/awesome-nix) | 5.6k | 14d ago | 454 | 😎 A curated list of the best resources in the Nix community [maintainer=@cyntheticfox]. |
+| [Uno Platform](https://github.com/MartinZikmund/awesome-uno-platform) | 82 | 17d ago | 73 | 📖 List of resources for developers building cross-platform .NET apps with Uno Platform. |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Arch-based Projects](https://github.com/PandaFoss/Awesome-Arch) `HTML` | 602 | 4mo ago | 134 | :sunglasses: A complete list of Arch-based projects. |
+| [Arch-based Projects](https://github.com/PandaFoss/Awesome-Arch) `HTML` | 602 | 5mo ago | 134 | :sunglasses: A complete list of Arch-based projects. |
 | [Backstage](https://github.com/shano/awesome-backstage) | 101 | 1mo ago | 26 | 📋 A curated list of awesome Backstage resources! |
 | [Bluetooth Low Energy](https://github.com/dotintent/awesome-ble) | 156 | 2mo ago | 94 | A collaborative list of Awesome Bluetooth Low Energy (BLE) resources. Feel free to contribute! |
 | [Cross-Platform](https://github.com/bcoe/awesome-cross-platform-nodejs) | 1.2k | 2mo ago | 164 | :two_men_holding_hands: A curated list of awesome developer tools for writing cross-platform Node.js code. |
 | [DOS](https://github.com/balintkissdev/awesome-dos) | 650 | 2mo ago | 58 | Curated list of references for development of DOS applications. |
 | [Flutter](https://github.com/Solido/awesome-flutter) `Dart` | 62.1k | 3mo ago | 1,945 | An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. |
 | [iOS](https://github.com/vsouza/awesome-ios) `Swift` | 54.2k | 3mo ago | 6,517 | A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects. |
-| [Node.js](https://github.com/sindresorhus/awesome-nodejs) | 67.7k | 3mo ago | 887 | :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]. |
+| [Node.js](https://github.com/sindresorhus/awesome-nodejs) | 67.8k | 3mo ago | 887 | :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]. |
 | [React Native](https://github.com/jondot/awesome-react-native) | 35.7k | 3mo ago | 2,195 | Awesome React Native components, news, tools, and learning material! |
 | [WebExtensions](https://github.com/fregante/Awesome-WebExtensions) | 1.5k | 2mo ago | 77 | A curated list of awesome resources for WebExtensions development. |
 
@@ -105,7 +105,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [DigitalOcean](https://github.com/jonleibowitz/awesome-digitalocean) | 384 | 5y ago | 76 | A curated list of amazingly awesome DigitalOcean resources inspired by Awesome Sysadmin. |
 | [Firebase](https://github.com/jthegedus/awesome-firebase) | 796 | 2y ago | 221 | 🔥 List of Firebase talks, tools, examples & articles! Translations in  🇬🇧 🇷🇺 Contributions welcome! |
 | [Frontend Development](https://github.com/dypsilon/frontend-dev-bookmarks) | 48.0k | 2y ago | 390 | Manually curated collection of resources for frontend web developers. |
-| [Fuse](https://github.com/fuse-compound/awesome-fuse) | 362 | 7y ago | 220 | A curated list of awesome Fuse applications, articles, and plugins. |
+| [Fuse](https://github.com/fuse-compound/awesome-fuse) | 363 | 7y ago | 220 | A curated list of awesome Fuse applications, articles, and plugins. |
 | [Heroku](https://github.com/ianstormtaylor/awesome-heroku) | 320 | 5y ago | 63 | A curated list of helpful Heroku resources. |
 | [IBM Cloud](https://github.com/victorshinya/awesome-ibmcloud) `HTML` | 107 | 5y ago | 276 | A curated list of awesome IBM Cloud SDKs, open source repositories, tools, blogs and other resources. |
 | [IoT & Hybrid Apps](https://github.com/weblancaster/awesome-IoT-hybrid) | 618 | 5y ago | 64 | The missing awesome list - collection of awesome IoT and Hybrid Apps frameworks, tools, resources, videos and shiny things. |
@@ -137,32 +137,32 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [C/C++](https://github.com/fffaraz/awesome-cpp) | 74.8k | today | 2,067 | A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff. |
-| [Common Lisp](https://github.com/CodyReichert/awesome-cl) `Makefile` | 3.0k | 1d ago | 1,328 | A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff. |
-| [ESLint](https://github.com/dustinspecker/awesome-eslint) | 4.8k | 6d ago | 371 | A list of awesome ESLint plugins, configs, etc. |
-| [Go](https://github.com/avelino/awesome-go) `Go` | 198.0k | today | 5,772 | A curated list of awesome Go frameworks, libraries and software. |
-| [JavaScript](https://github.com/sorrycc/awesome-javascript) | 35.0k | 3d ago | 865 | 🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things. |
-| [Python](https://github.com/vinta/awesome-python) `Python` | 338.5k | 1d ago | 3,482 | The definitive list that answers "I want to do X in Python, which tool should I use?". |
-| [Ruby](https://github.com/markets/awesome-ruby) | 14.2k | 3d ago | 1,554 | 💎 A collection of awesome Ruby libraries, tools, frameworks and software. |
-| [Rust](https://github.com/rust-unofficial/awesome-rust) `Rust` | 61.2k | today | 6,701 | A curated list of Rust code and resources. |
-| [Typing](https://github.com/typeddjango/awesome-python-typing) | 2.0k | 1d ago | 166 | Collection of awesome Python types, stubs, plugins, and tools to work with them. |
-| [V](https://github.com/vlang/awesome-v) | 2.1k | 5d ago | 385 | A curated list of awesome V frameworks, libraries, software and resources. |
+| [C/C++](https://github.com/fffaraz/awesome-cpp) | 74.8k | 1d ago | 2,067 | A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff. |
+| [Common Lisp](https://github.com/CodyReichert/awesome-cl) `Makefile` | 3.0k | 2d ago | 1,328 | A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff. |
+| [ESLint](https://github.com/dustinspecker/awesome-eslint) | 4.8k | 7d ago | 371 | A list of awesome ESLint plugins, configs, etc. |
+| [Go](https://github.com/avelino/awesome-go) `Go` | 198.3k | 1d ago | 5,772 | A curated list of awesome Go frameworks, libraries and software. |
+| [JavaScript](https://github.com/sorrycc/awesome-javascript) | 35.0k | 4d ago | 865 | 🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things. |
+| [Python](https://github.com/vinta/awesome-python) `Python` | 338.7k | 2d ago | 3,482 | The definitive list that answers "I want to do X in Python, which tool should I use?". |
+| [Ruby](https://github.com/markets/awesome-ruby) | 14.2k | 4d ago | 1,554 | 💎 A collection of awesome Ruby libraries, tools, frameworks and software. |
+| [Rust](https://github.com/rust-unofficial/awesome-rust) `Rust` | 61.2k | today | 6,705 | A curated list of Rust code and resources. |
+| [Typing](https://github.com/typeddjango/awesome-python-typing) | 2.0k | 2d ago | 166 | Collection of awesome Python types, stubs, plugins, and tools to work with them. |
+| [V](https://github.com/vlang/awesome-v) | 2.1k | 6d ago | 385 | A curated list of awesome V frameworks, libraries, software and resources. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Ada/SPARK](https://github.com/ohenley/awesome-ada) | 883 | 22d ago | 743 | A curated list of awesome resources related to the Ada and SPARK programming language. |
-| [CircuitPython](https://github.com/adafruit/awesome-circuitpython) | 749 | 23d ago | 355 | A curated list of awesome CircuitPython guides, videos, libraries, frameworks, software and resources. |
-| [Clojure](https://github.com/razum2um/awesome-clojure) `Clojure` | 2.9k | 9d ago | 292 | A curated list of awesome Clojure libraries and resources. Inspired by awesome-... stuff. |
-| [Composer](https://github.com/jakoch/awesome-composer) | 909 | 17d ago | 276 |  :sunglasses: A curated awesome list for Composer, Packagist, Satis, Plugins, Scripts, Composer related resources, tutorials. |
-| [Crystal](https://github.com/veelenga/awesome-crystal) `Crystal` | 3.6k | 13d ago | 866 | :gem: A collection of awesome Crystal libraries, tools, frameworks and software. |
-| [F#](https://github.com/fsprojects/awesome-fsharp) `F#` | 1.4k | 29d ago | 418 | A curated list of awesome F# frameworks, libraries, software and resources. |
-| [J2ME](https://github.com/hstsethi/awesome-j2me) `Java` | 447 | 21d ago | 129 | Awesome list about everything related to J2ME. Documentation, academic papers, tutorials, communities, IDEs, SDKs, emulators, apps, video games. |
-| [Learning](https://github.com/iamericfletcher/awesome-r-learning-resources) | 668 | 18d ago | 311 | A curated collection of free resources to help deepen your understanding of the R programming language. Updated regularly. Contributions encouraged via pull request (see contributing.md). |
-| [MicroPython](https://github.com/mcauser/awesome-micropython) `HTML` | 1.8k | 16d ago | 1,128 | A curated list of awesome MicroPython libraries, frameworks, software and resources. |
-| [Swift](https://github.com/matteocrippa/awesome-swift) `Ruby` | 26.4k | 25d ago | 4,136 | A collaborative list of awesome Swift libraries and resources. Feel free to contribute! |
-| [VBA](https://github.com/sancarn/awesome-vba) | 650 | 11d ago | 126 | A curated list of awesome VBA/VB6 frameworks, libraries, software and resources. |
+| [Ada/SPARK](https://github.com/ohenley/awesome-ada) | 883 | 23d ago | 743 | A curated list of awesome resources related to the Ada and SPARK programming language. |
+| [CircuitPython](https://github.com/adafruit/awesome-circuitpython) | 750 | 24d ago | 355 | A curated list of awesome CircuitPython guides, videos, libraries, frameworks, software and resources. |
+| [Clojure](https://github.com/razum2um/awesome-clojure) `Clojure` | 2.9k | 10d ago | 292 | A curated list of awesome Clojure libraries and resources. Inspired by awesome-... stuff. |
+| [Composer](https://github.com/jakoch/awesome-composer) | 909 | 18d ago | 276 |  :sunglasses: A curated awesome list for Composer, Packagist, Satis, Plugins, Scripts, Composer related resources, tutorials. |
+| [Crystal](https://github.com/veelenga/awesome-crystal) `Crystal` | 3.6k | 14d ago | 866 | :gem: A collection of awesome Crystal libraries, tools, frameworks and software. |
+| [F#](https://github.com/fsprojects/awesome-fsharp) `F#` | 1.4k | 1mo ago | 418 | A curated list of awesome F# frameworks, libraries, software and resources. |
+| [J2ME](https://github.com/hstsethi/awesome-j2me) `Java` | 447 | 22d ago | 129 | Awesome list about everything related to J2ME. Documentation, academic papers, tutorials, communities, IDEs, SDKs, emulators, apps, video games. |
+| [Learning](https://github.com/iamericfletcher/awesome-r-learning-resources) | 668 | 19d ago | 311 | A curated collection of free resources to help deepen your understanding of the R programming language. Updated regularly. Contributions encouraged via pull request (see contributing.md). |
+| [MicroPython](https://github.com/mcauser/awesome-micropython) `HTML` | 1.8k | 17d ago | 1,128 | A curated list of awesome MicroPython libraries, frameworks, software and resources. |
+| [Swift](https://github.com/matteocrippa/awesome-swift) `Ruby` | 26.4k | 26d ago | 4,136 | A collaborative list of awesome Swift libraries and resources. Feel free to contribute! |
+| [VBA](https://github.com/sancarn/awesome-vba) | 650 | 12d ago | 126 | A curated list of awesome VBA/VB6 frameworks, libraries, software and resources. |
 
 ### Updated in the last 6 months
 
@@ -170,7 +170,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 |:---|---:|:---:|---:|:---|
 | [AutoHotkey](https://github.com/ahkscript/awesome-AutoHotkey) | 3.1k | 1mo ago | 406 | A curated list of awesome AutoHotkey libraries, library distributions, scripts, tools and resources. |
 | [CMake](https://github.com/onqtam/awesome-cmake) | 5.5k | 3mo ago | 118 | A curated list of awesome CMake resources, scripts, modules and examples. |
-| [D](https://github.com/dlang-community/awesome-d) `D` | 771 | 1mo ago | 353 |   A curated list of awesome D documents, frameworks, libraries and software. Inspired by awesome-python. |
+| [D](https://github.com/dlang-community/awesome-d) `D` | 772 | 1mo ago | 353 |   A curated list of awesome D documents, frameworks, libraries and software. Inspired by awesome-python. |
 | [Elm](https://github.com/sporto/awesome-elm) | 3.7k | 4mo ago | 551 | A curated list of useful Elm tutorials, libraries and software. Inspired by awesome list. Feel free to contribute. :rocket:. |
 | [Esolangs](https://github.com/angrykoala/awesome-esolangs) | 608 | 2mo ago | 166 | Curated list of awesome Esoteric languages and resources. |
 | [Fortran](https://github.com/rabbiabram/awesome-fortran) | 416 | 5mo ago | 48 | Awesome list of Fortran libs. |
@@ -227,7 +227,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [R](https://github.com/qinwf/awesome-R) `R` | 6.5k | 1y ago | 428 | A curated list of awesome R packages, frameworks and software. |
 | [RxJava](https://github.com/eleventigers/awesome-rxjava) | 306 | 7y ago | 27 | Useful resources for working with RxJava. |
 | [Scala](https://github.com/lauris/awesome-scala) `Python` | 9.3k | 2y ago | 1,080 | A community driven list of useful Scala libraries, frameworks and software. |
-| [Standard Style](https://github.com/standard/awesome-standard) | 408 | 3y ago | 56 | Documenting the explosion of packages in the standard ecosystem! |
+| [Standard Style](https://github.com/standard/awesome-standard) | 409 | 3y ago | 56 | Documenting the explosion of packages in the standard ecosystem! |
 | [Tips](https://github.com/loverajoel/jstips) | 12.4k | 1y ago | 451 | This is about useful JS tips! |
 
 ### Unknown
@@ -246,36 +246,35 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Angular](https://github.com/PatrickJS/awesome-angular) `HTML` | 10.1k | today | 2,889 | :page_facing_up: A curated list of awesome Angular resources. |
-| [Charting](https://github.com/zingchart/awesome-charting) | 2.1k | 6d ago | 68 | A curated list of the best charting and dataviz resources that developers may find useful, including the best JavaScript charting libraries. |
-| [Cycle.js](https://github.com/cyclejs-community/awesome-cyclejs) | 821 | 6d ago | 204 | A curated list of awesome Cycle.js resources. |
-| [Frontend GIS](https://github.com/joewdavies/awesome-frontend-gis) | 888 | 7d ago | 323 | Geospatial resources for web development :earth_africa: 🗺️. |
-| [Storybook](https://github.com/lauthieb/awesome-storybook) | 426 | 1d ago | 78 | A collection of awesome resources about @storybookjs ecosystem 🎨. |
-| [Web Accessibility](https://github.com/brunopulis/awesome-a11y) | 2.0k | 2d ago | 681 | A curate list about A11Y. |
-| [Web Audio](https://github.com/notthetup/awesome-webaudio) | 1.4k | 6d ago | 196 | A curated list of awesome WebAudio packages and resources. |
-| [Web Typography](https://github.com/deanhume/typography) | 727 | 6d ago | 80 | A collection of web typography resources. |
-| [WebGL](https://github.com/sjfricke/awesome-webgl) | 1.5k | 1d ago | 193 | A curated list of awesome WebGL libraries, resources and much more. |
+| [Angular](https://github.com/PatrickJS/awesome-angular) `HTML` | 10.1k | today | 2,890 | :page_facing_up: A curated list of awesome Angular resources. |
+| [Charting](https://github.com/zingchart/awesome-charting) | 2.1k | 7d ago | 68 | A curated list of the best charting and dataviz resources that developers may find useful, including the best JavaScript charting libraries. |
+| [Cycle.js](https://github.com/cyclejs-community/awesome-cyclejs) | 821 | 7d ago | 204 | A curated list of awesome Cycle.js resources. |
+| [Storybook](https://github.com/lauthieb/awesome-storybook) | 426 | 2d ago | 78 | A collection of awesome resources about @storybookjs ecosystem 🎨. |
+| [Web Accessibility](https://github.com/brunopulis/awesome-a11y) | 2.0k | 3d ago | 681 | A curate list about A11Y. |
+| [Web Audio](https://github.com/notthetup/awesome-webaudio) | 1.4k | 7d ago | 196 | A curated list of awesome WebAudio packages and resources. |
+| [Web Typography](https://github.com/deanhume/typography) | 727 | 7d ago | 80 | A collection of web typography resources. |
+| [WebGL](https://github.com/sjfricke/awesome-webgl) | 1.5k | 2d ago | 193 | A curated list of awesome WebGL libraries, resources and much more. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Blazor](https://github.com/AdrienTorris/awesome-blazor) | 9.4k | 13d ago | 2,771 | Resources for Blazor, a .NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly. |
-| [CSS](https://github.com/awesome-css-group/awesome-css) | 5.7k | 12d ago | 456 | :art: A curated contents of amazing CSS :). |
-| [Design systems](https://github.com/klaufel/awesome-design-systems) | 917 | 26d ago | 102 | 📒 A curated list of bookmarks, resources and articles about design systems focused on developers. |
-| [Frameworks](https://github.com/troxler/awesome-css-frameworks) `CSS` | 9.6k | 29d ago | 224 | List of awesome CSS frameworks in 2026. |
-| [Master CSS](https://github.com/master-co/awesome-master-css) | 39 | 25d ago | 35 | A markup-driven CSS orchestration language for developers and AI agents. |
-| [Preact](https://github.com/preactjs/awesome-preact) | 1.0k | 10d ago | 146 | A curated list of amazingly awesome things regarding Preact ecosystem :star2:. |
-| [Progressive Web Apps](https://github.com/TalAter/awesome-progressive-web-apps) | 1.6k | 1mo ago | 43 | :sunrise: A collection of awesome resources for building progressive web apps. |
-| [Svelte](https://github.com/TheComputerM/awesome-svelte) | 2.2k | 14d ago | 320 | ⚡ A curated list of awesome Svelte resources. |
-| [Web Performance Budget](https://github.com/pajaydev/awesome-web-performance-budget) | 131 | 15d ago | 51 | ⚡️Articles, Websites, Tools and Case Studies to implement performance budget to a website. (PR 's welcomed). |
+| [Blazor](https://github.com/AdrienTorris/awesome-blazor) | 9.4k | 14d ago | 2,771 | Resources for Blazor, a .NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly. |
+| [CSS](https://github.com/awesome-css-group/awesome-css) | 5.7k | 13d ago | 456 | :art: A curated contents of amazing CSS :). |
+| [Design systems](https://github.com/klaufel/awesome-design-systems) | 917 | 27d ago | 102 | 📒 A curated list of bookmarks, resources and articles about design systems focused on developers. |
+| [Frameworks](https://github.com/troxler/awesome-css-frameworks) `CSS` | 9.6k | 1mo ago | 224 | List of awesome CSS frameworks in 2026. |
+| [Frontend GIS](https://github.com/joewdavies/awesome-frontend-gis) | 889 | 8d ago | 323 | Geospatial resources for web development :earth_africa: 🗺️. |
+| [Master CSS](https://github.com/master-co/awesome-master-css) | 39 | 26d ago | 35 | A markup-driven CSS orchestration language for developers and AI agents. |
+| [Preact](https://github.com/preactjs/awesome-preact) | 1.0k | 11d ago | 146 | A curated list of amazingly awesome things regarding Preact ecosystem :star2:. |
+| [Svelte](https://github.com/TheComputerM/awesome-svelte) | 2.2k | 15d ago | 320 | ⚡ A curated list of awesome Svelte resources. |
+| [Web Performance Budget](https://github.com/pajaydev/awesome-web-performance-budget) | 131 | 16d ago | 51 | ⚡️Articles, Websites, Tools and Case Studies to implement performance budget to a website. (PR 's welcomed). |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
 | [Canvas](https://github.com/raphamorim/awesome-canvas) `Markdown` | 1.9k | 5mo ago | 96 | A curated list of awesome HTML5 Canvas with examples, related articles and posts. |
-| [Chrome DevTools](https://github.com/ChromeDevTools/awesome-chrome-devtools) | 7.2k | 2mo ago | 182 | Awesome tooling and resources in the Chrome DevTools & DevTools Protocol ecosystem. |
+| [Chrome DevTools](https://github.com/ChromeDevTools/awesome-chrome-devtools) | 7.3k | 2mo ago | 182 | Awesome tooling and resources in the Chrome DevTools & DevTools Protocol ecosystem. |
 | [Dojo Toolkit](https://github.com/petk/awesome-dojo) | 99 | 1mo ago | 85 | A curated list of awesome Dojo JavaScript Toolkit libraries, resources and other shiny things. |
 | [Inertia.js](https://github.com/innocenzi/awesome-inertiajs) | 255 | 5mo ago | 81 | A curated list of awesome Inertia.js resources. |
 | [JAMstack](https://github.com/automata/awesome-jamstack) | 1.4k | 3mo ago | 264 | Carefully curated list of awesome Jamstack resources. |
@@ -283,6 +282,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [Material Design](https://github.com/sachin1092/awesome-material) | 657 | 3mo ago | 48 | A curated list of Google's material design libraries for different frameworks. |
 | [Must-Watch Talks](https://github.com/AllThingsSmitty/must-watch-css) | 4.9k | 2mo ago | 152 | CSS talks you have to see covering CSS Grid, flexbox, custom variables, performance, frameworks, tooling, and more! 📺. |
 | [Next.js](https://github.com/unicodeveloper/awesome-nextjs) | 11.1k | 1mo ago | 494 | :notebook_with_decorative_cover: :books: A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for universal server-rendered React applications). |
+| [Progressive Web Apps](https://github.com/TalAter/awesome-progressive-web-apps) | 1.6k | 1mo ago | 43 | :sunrise: A collection of awesome resources for building progressive web apps. |
 | [Protips](https://github.com/AllThingsSmitty/css-protips) | 30.3k | 2mo ago | 412 | A collection of tips to help take your CSS skills pro. 🕹. |
 | [React](https://github.com/enaqx/awesome-react) | 75.5k | 3mo ago | 2,055 | A collection of awesome things regarding React ecosystem. |
 | [Sass](https://github.com/Famolus/awesome-sass) | 1.9k | 3mo ago | 215 | 🎨 Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources. |
@@ -368,19 +368,19 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Docker](https://github.com/veggiemonk/awesome-docker) | 37.3k | 1d ago | 3,164 | :whale: A curated list of Docker resources and projects. |
-| [FastAPI](https://github.com/mjhea0/awesome-fastapi) | 11.8k | 3d ago | 328 | A curated list of awesome things related to FastAPI. |
-| [Fiber](https://github.com/gofiber/awesome-fiber) | 854 | 1d ago | 188 | ✨ A curated list of awesome Fiber middlewares, boilerplates, recipes, articles and tools. |
-| [IAM](https://github.com/kdeldycke/awesome-iam) | 2.3k | 6d ago | 680 | 👤 Identity and Access Management knowledge for cloud platforms. |
-| [Kubernetes](https://github.com/ramitsurana/awesome-kubernetes) `Shell` | 16.1k | 6d ago | 1,206 | A curated list for awesome kubernetes sources :ship::tada:. |
-| [OpenTofu](https://github.com/virtualroot/awesome-opentofu) `SCSS` | 220 | 6d ago | 330 | A curated list of OpenTofu tools, resources, and related projects. |
-| [Rails](https://github.com/gramantin/awesome-rails) | 3.9k | 3d ago | 463 | A curated list of awesome things related to Ruby on Rails. |
+| [Docker](https://github.com/veggiemonk/awesome-docker) | 37.4k | 2d ago | 3,164 | :whale: A curated list of Docker resources and projects. |
+| [FastAPI](https://github.com/mjhea0/awesome-fastapi) | 11.8k | 4d ago | 328 | A curated list of awesome things related to FastAPI. |
+| [Fiber](https://github.com/gofiber/awesome-fiber) | 855 | 2d ago | 188 | ✨ A curated list of awesome Fiber middlewares, boilerplates, recipes, articles and tools. |
+| [IAM](https://github.com/kdeldycke/awesome-iam) | 2.3k | today | 680 | 👤 Identity and Access Management knowledge for cloud platforms. |
+| [Kubernetes](https://github.com/ramitsurana/awesome-kubernetes) `Shell` | 16.1k | 7d ago | 1,206 | A curated list for awesome kubernetes sources :ship::tada:. |
+| [OpenTofu](https://github.com/virtualroot/awesome-opentofu) `SCSS` | 220 | 7d ago | 330 | A curated list of OpenTofu tools, resources, and related projects. |
+| [Rails](https://github.com/gramantin/awesome-rails) | 3.9k | 4d ago | 463 | A curated list of awesome things related to Ruby on Rails. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [CakePHP](https://github.com/friendsofcake/awesome-cakephp) | 935 | 25d ago | 1,240 | A curated list of amazingly awesome CakePHP plugins, resources and shiny things. |
+| [CakePHP](https://github.com/friendsofcake/awesome-cakephp) | 935 | 26d ago | 1,240 | A curated list of amazingly awesome CakePHP plugins, resources and shiny things. |
 
 ### Updated in the last 6 months
 
@@ -404,7 +404,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Apache Wicket](https://github.com/PhantomYdn/awesome-wicket) | 91 | 6y ago | 35 | A curated list of awesome projects powered by Apache Wicket. |
+| [Apache Wicket](https://github.com/PhantomYdn/awesome-wicket) | 90 | 6y ago | 35 | A curated list of awesome projects powered by Apache Wicket. |
 | [Dash](https://github.com/ucg8j/awesome-dash) `Python` | 2.3k | 1y ago | 151 | A curated list of awesome Dash (plotly) resources. |
 | [Education](https://github.com/pehapkari/awesome-symfony-education) | 315 | 6y ago | 75 | Useful sources around Symfony - articles, series and books (not Bundles). |
 | [Education](https://github.com/fukuball/Awesome-Laravel-Education) `PHP` | 398 | 4y ago | 59 | A curated list of resources for learning about the Laravel PHP Framework. |
@@ -432,20 +432,20 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Data Science](https://github.com/academic/awesome-datascience) | 30.4k | 2d ago | 1,484 | :memo: An awesome Data Science repository to learn and apply for real world problems. |
-| [JAX](https://github.com/n2cholas/awesome-jax) | 2.2k | today | 327 | JAX - A curated list of resources https://github.com/google/jax. |
-| [Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) `Python` | 75.0k | 1d ago | 2,188 | A curated list of awesome Machine Learning frameworks, libraries and software. |
-| [Static Analysis & Code Quality](https://github.com/analysis-tools-dev/static-analysis) `Rust` | 14.9k | 3d ago | 9,403 | ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality. |
-| [TensorFlow.js](https://github.com/aaronhma/awesome-tensorflow-js) | 189 | 1d ago | 53 | Awesome TensorFlow.js - A curated list of dedicated resources to master TensorFlow.js. |
+| [Data Science](https://github.com/academic/awesome-datascience) | 30.4k | 3d ago | 1,484 | :memo: An awesome Data Science repository to learn and apply for real world problems. |
+| [JAX](https://github.com/n2cholas/awesome-jax) | 2.2k | 1d ago | 327 | JAX - A curated list of resources https://github.com/google/jax. |
+| [Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) `Python` | 75.0k | today | 2,190 | A curated list of awesome Machine Learning frameworks, libraries and software. |
+| [Static Analysis & Code Quality](https://github.com/analysis-tools-dev/static-analysis) `Rust` | 14.9k | 4d ago | 9,403 | ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality. |
+| [TensorFlow.js](https://github.com/aaronhma/awesome-tensorflow-js) | 189 | 2d ago | 53 | Awesome TensorFlow.js - A curated list of dedicated resources to master TensorFlow.js. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [AI in Finance](https://github.com/georgezouq/awesome-ai-in-finance) | 6.8k | 25d ago | 339 | 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market. |
-| [Generative AI](https://github.com/steven2358/awesome-generative-ai) | 12.9k | 16d ago | 589 | A curated list of modern Generative Artificial Intelligence projects and services. |
-| [Open Source Society University](https://github.com/ossu/computer-science) `HTML` | 212.3k | 28d ago | 1,112 | 🎓 Path to a free self-taught education in Computer Science! |
-| [Theoretical Computer Science](https://github.com/mostafatouny/awesome-theoretical-computer-science) `Python` | 1.3k | 20d ago | 254 | Math & CS awesome List, distinguished by proof and logic technique. |
+| [AI in Finance](https://github.com/georgezouq/awesome-ai-in-finance) | 6.8k | 26d ago | 339 | 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market. |
+| [Generative AI](https://github.com/steven2358/awesome-generative-ai) | 12.9k | 17d ago | 589 | A curated list of modern Generative Artificial Intelligence projects and services. |
+| [Open Source Society University](https://github.com/ossu/computer-science) `HTML` | 212.4k | 28d ago | 1,112 | 🎓 Path to a free self-taught education in Computer Science! |
+| [Theoretical Computer Science](https://github.com/mostafatouny/awesome-theoretical-computer-science) `Python` | 1.3k | 21d ago | 254 | Math & CS awesome List, distinguished by proof and logic technique. |
 
 ### Updated in the last 6 months
 
@@ -459,7 +459,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
 | [Empirical Software Engineering](https://github.com/dspinellis/awesome-msr) | 496 | 6mo ago | 124 | A curated repository of software engineering repository mining data sets. |
-| [Linguistics](https://github.com/theimpossibleastronaut/awesome-linguistics) | 471 | 9mo ago | 67 | A curated list of anything remotely related to linguistics. |
+| [Linguistics](https://github.com/theimpossibleastronaut/awesome-linguistics) | 472 | 9mo ago | 67 | A curated list of anything remotely related to linguistics. |
 | [TensorFlow](https://github.com/jtoy/awesome-tensorflow) | 17.5k | 10mo ago | 300 | TensorFlow - A curated list of dedicated resources http://tensorflow.org. |
 
 ### Updated more than a year ago
@@ -488,7 +488,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [Tutorials](https://github.com/siboehm/awesome-learn-datascience) | 805 | 2y ago | 18 | :chart_with_upwards_trend: Curated list of resources to help you get started with Data Science. |
 | [Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials) | 18.4k | 2y ago | 308 | machine learning and deep learning tutorials, articles and other resources. |
 | [University Courses](https://github.com/prakhar1989/awesome-courses) | 73.5k | 3y ago | 554 | :books: List of awesome university courses for learning Computer Science! |
-| [XAI](https://github.com/altamiracorp/awesome-xai) | 203 | 5y ago | 64 | Awesome Explainable AI (XAI) and Interpretable ML Papers and Resources. |
+| [XAI](https://github.com/altamiracorp/awesome-xai) | 204 | 5y ago | 64 | Awesome Explainable AI (XAI) and Interpretable ML Papers and Resources. |
 
 ### Unknown
 
@@ -502,14 +502,9 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Public Datasets](https://github.com/awesomedata/awesome-public-datasets) | 80.7k | today | 1,642 | A topic-centric list of HQ open datasets. |
-| [Streaming](https://github.com/manuzhang/awesome-streaming) `JavaScript` | 3.0k | today | 189 | a curated list of awesome streaming frameworks, applications, etc. |
-
-### Updated this month
-
-| Repository | Stars | Last Push | Commits | Description |
-|:---|---:|:---:|---:|:---|
-| [Data Engineering](https://github.com/igorbarinov/awesome-data-engineering) | 9.3k | 11d ago | 453 | A curated list of data engineering tools for software developers. |
+| [Data Engineering](https://github.com/igorbarinov/awesome-data-engineering) | 9.3k | today | 454 | A curated list of data engineering tools for software developers. |
+| [Public Datasets](https://github.com/awesomedata/awesome-public-datasets) | 80.7k | today | 1,643 | A topic-centric list of HQ open datasets. |
+| [Streaming](https://github.com/manuzhang/awesome-streaming) `JavaScript` | 3.0k | today | 191 | a curated list of awesome streaming frameworks, applications, etc. |
 
 ### Updated in the last 6 months
 
@@ -543,16 +538,16 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Algorithms](https://github.com/tayllan/awesome-algorithms) | 25.7k | 3d ago | 303 | A curated list of awesome places to learn and/or practice algorithms. |
-| [Math](https://github.com/rossant/awesome-math) `Python` | 17.2k | 5d ago | 353 | A curated list of awesome mathematics resources. |
-| [Papers We Love](https://github.com/papers-we-love/papers-we-love) `Shell` | 112.2k | today | 895 | Papers from the computer science community to read and discuss. |
+| [Algorithms](https://github.com/tayllan/awesome-algorithms) | 25.7k | 4d ago | 303 | A curated list of awesome places to learn and/or practice algorithms. |
+| [Math](https://github.com/rossant/awesome-math) `Python` | 17.2k | 6d ago | 353 | A curated list of awesome mathematics resources. |
+| [Papers We Love](https://github.com/papers-we-love/papers-we-love) `Shell` | 112.2k | 1d ago | 895 | Papers from the computer science community to read and discuss. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Complex Systems](https://github.com/sellisd/awesome-complexity) | 307 | 28d ago | 61 | An awesome list of complex systems science resources. |
-| [Talks](https://github.com/JanVanRyswyck/awesome-talks) | 6.2k | 20d ago | 234 | Awesome online talks and screencasts. |
+| [Complex Systems](https://github.com/sellisd/awesome-complexity) | 307 | 29d ago | 61 | An awesome list of complex systems science resources. |
+| [Talks](https://github.com/JanVanRyswyck/awesome-talks) | 6.2k | 21d ago | 234 | Awesome online talks and screencasts. |
 
 ### Updated in the last 6 months
 
@@ -560,7 +555,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 |:---|---:|:---:|---:|:---|
 | [Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) `Python` | 16.9k | 3mo ago | 229 | A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers. |
 | [Audit Algorithms](https://github.com/erwanlemerrer/awesome-audit-algorithms) | 124 | 5mo ago | 140 | A curated list of algorithms and papers for auditing black-box algorithms. |
-| [Education](https://github.com/gaerae/awesome-algorithms-education) | 916 | 1mo ago | 64 | A curated list of courses, online judges, visualizations, books and competitions for learning and practicing algorithms. English and Korean. |
+| [Education](https://github.com/gaerae/awesome-algorithms-education) | 917 | 1mo ago | 64 | A curated list of courses, online judges, visualizations, books and competitions for learning and practicing algorithms. English and Korean. |
 | [VLM Architectures](https://github.com/gokayfem/awesome-vlm-architectures) `Markdown` | 1.4k | 1mo ago | 261 | Curated visual catalog of 200+ vision-language model (VLM/MLLM) architectures: papers, diagrams, training recipes, datasets, and a release timeline for multimodal AI agents. |
 
 ### Updated more than a year ago
@@ -584,7 +579,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) `Python` | 403.4k | today | 10,315 | :books: Freely available programming books. |
+| [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) `Python` | 403.4k | today | 10,322 | :books: Freely available programming books. |
 
 ### Updated in the last 6 months
 
@@ -612,7 +607,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Neovim](https://github.com/rockerBOO/awesome-neovim) `Shell` | 21.6k | today | 2,321 | Collections of awesome neovim plugins. |
+| [Neovim](https://github.com/rockerBOO/awesome-neovim) `Shell` | 21.6k | 1d ago | 2,321 | Collections of awesome neovim plugins. |
 
 ### Updated in the last 6 months
 
@@ -634,31 +629,31 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [ComputerCraft](https://github.com/tomodachi94/awesome-computercraft) `Just` | 326 | 5d ago | 242 | Useful libraries, programs, literature, and mods for ComputerCraft and its forks. |
-| [Game Development](https://github.com/ellisonleao/magictools) `Markdown` | 18.0k | today | 691 | :video_game: :pencil: A list of Game Development resources to make magic happen. |
-| [Game Engine Development](https://github.com/stevinz/awesome-game-engine-dev) | 1.5k | 4d ago | 408 | Awesome list of resources for Game Engine Development. |
-| [Game Production](https://github.com/vhladiienko/awesome-game-production) | 242 | 5d ago | 120 | A curated list of awesome resources, related to game production process: books, articles, tools, project management stuff etc. |
-| [Game Remakes](https://github.com/radek-sprta/awesome-game-remakes) | 1.6k | 3d ago | 147 | Actively maintained open-source game remakes. |
-| [PlayCanvas](https://github.com/playcanvas/awesome-playcanvas) | 509 | 1d ago | 313 | A curated list of awesome PlayCanvas assets, resources, and more. |
-| [Roblox](https://github.com/awesome-roblox/awesome-roblox) | 105 | 3d ago | 109 | A curated list of awesome things related to Roblox OSS. |
+| [ComputerCraft](https://github.com/tomodachi94/awesome-computercraft) `Just` | 326 | 6d ago | 242 | Useful libraries, programs, literature, and mods for ComputerCraft and its forks. |
+| [Flame](https://github.com/flame-engine/awesome-flame) | 1.4k | today | 160 | An awesome list that curates the best Flame games, projects, libraries, tools, tutorials, articles and more. |
+| [Game Development](https://github.com/ellisonleao/magictools) `Markdown` | 18.0k | today | 696 | :video_game: :pencil: A list of Game Development resources to make magic happen. |
+| [Game Engine Development](https://github.com/stevinz/awesome-game-engine-dev) | 1.5k | 5d ago | 408 | Awesome list of resources for Game Engine Development. |
+| [Game Production](https://github.com/vhladiienko/awesome-game-production) | 242 | 6d ago | 120 | A curated list of awesome resources, related to game production process: books, articles, tools, project management stuff etc. |
+| [Game Remakes](https://github.com/radek-sprta/awesome-game-remakes) | 1.6k | 4d ago | 147 | Actively maintained open-source game remakes. |
+| [PlayCanvas](https://github.com/playcanvas/awesome-playcanvas) | 510 | 2d ago | 313 | A curated list of awesome PlayCanvas assets, resources, and more. |
+| [Roblox](https://github.com/awesome-roblox/awesome-roblox) | 105 | 4d ago | 109 | A curated list of awesome things related to Roblox OSS. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Esports](https://github.com/strift/awesome-esports) | 106 | 13d ago | 45 | A curated list of open-source projects related to esports. |
-| [Flame](https://github.com/flame-engine/awesome-flame) | 1.4k | 8d ago | 159 | An awesome list that curates the best Flame games, projects, libraries, tools, tutorials, articles and more. |
-| [Game Boy Development](https://github.com/gbdev/awesome-gbdev) `JavaScript` | 4.6k | 17d ago | 588 | A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs. |
-| [Game Datasets](https://github.com/leomaurodesenv/game-datasets) | 1.2k | 8d ago | 109 | :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games. |
-| [Games of Coding](https://github.com/michelpereira/awesome-games-of-coding) | 2.2k | 25d ago | 157 | A curated list of games that can teach you how to learn a programming language. |
-| [Open Source Games](https://github.com/michelpereira/awesome-open-source-games) | 3.5k | 20d ago | 821 | Collection of Games that have the source code available on GitHub. |
-| [PICO-8](https://github.com/pico-8/awesome-PICO-8) | 3.1k | 8d ago | 217 | A curated list of awesome PICO-8 resources, carts, tools and more. |
+| [Esports](https://github.com/strift/awesome-esports) | 106 | 14d ago | 45 | A curated list of open-source projects related to esports. |
+| [Game Boy Development](https://github.com/gbdev/awesome-gbdev) `JavaScript` | 4.6k | 18d ago | 588 | A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs. |
+| [Game Datasets](https://github.com/leomaurodesenv/game-datasets) | 1.2k | 9d ago | 109 | :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games. |
+| [Games of Coding](https://github.com/michelpereira/awesome-games-of-coding) | 2.2k | 26d ago | 157 | A curated list of games that can teach you how to learn a programming language. |
+| [Open Source Games](https://github.com/michelpereira/awesome-open-source-games) | 3.5k | 21d ago | 821 | Collection of Games that have the source code available on GitHub. |
+| [PICO-8](https://github.com/pico-8/awesome-PICO-8) | 3.1k | 9d ago | 217 | A curated list of awesome PICO-8 resources, carts, tools and more. |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Babylon.js](https://github.com/Symbitic/awesome-babylonjs) | 359 | 1mo ago | 62 | A curated list of awesome things related to Babylon.js. |
+| [Babylon.js](https://github.com/Symbitic/awesome-babylonjs) | 359 | 2mo ago | 62 | A curated list of awesome things related to Babylon.js. |
 | [GameMaker](https://github.com/bytecauldron/awesome-gamemaker) | 517 | 1mo ago | 269 | A curated list of awesome libraries, snippets, guides, and projects for GameMaker. |
 | [LÖVE](https://github.com/love2d-community/awesome-love2d) `PowerShell` | 4.6k | 2mo ago | 681 | A curated list of amazingly awesome LÖVE libraries, resources and shiny things. |
 
@@ -666,7 +661,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Discord Communities](https://github.com/mhxion/awesome-discord-communities) `Python` | 3.6k | 7mo ago | 549 | A curated list of awesome Discord communities for programmers. |
+| [Discord Communities](https://github.com/mhxion/awesome-discord-communities) `Python` | 3.7k | 7mo ago | 549 | A curated list of awesome Discord communities for programmers. |
 
 ### Updated more than a year ago
 
@@ -694,16 +689,16 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [WezTerm](https://github.com/michaelbrusegard/awesome-wezterm) | 798 | 6d ago | 135 | Collections of awesome WezTerm plugins. |
-| [ZSH Plugins](https://github.com/unixorn/awesome-zsh-plugins) `Shell` | 18.2k | 3d ago | 6,730 | A collection of ZSH frameworks, plugins, themes and tutorials. |
+| [WezTerm](https://github.com/michaelbrusegard/awesome-wezterm) | 798 | 7d ago | 135 | Collections of awesome WezTerm plugins. |
+| [ZSH Plugins](https://github.com/unixorn/awesome-zsh-plugins) `Shell` | 18.2k | today | 6,733 | A collection of ZSH frameworks, plugins, themes and tutorials. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Fish](https://github.com/jorgebucaran/awsm.fish) | 5.1k | 18d ago | 179 | A curation of prompts, plugins & other Fish treasures 🐚💎. |
-| [FOSS for Developers](https://github.com/tvvocold/FOSS-for-Dev) | 1.5k | 22d ago | 53 | A hub of Free and open-source software for developers. |
-| [Pinned Gists](https://github.com/matchai/awesome-pinned-gists) | 2.1k | 21d ago | 73 | 📌✨ A collection of awesome dynamic pinned gists for GitHub. |
+| [Fish](https://github.com/jorgebucaran/awsm.fish) | 5.1k | 19d ago | 179 | A curation of prompts, plugins & other Fish treasures 🐚💎. |
+| [FOSS for Developers](https://github.com/tvvocold/FOSS-for-Dev) | 1.5k | 23d ago | 53 | A hub of Free and open-source software for developers. |
+| [Pinned Gists](https://github.com/matchai/awesome-pinned-gists) | 2.1k | 22d ago | 73 | 📌✨ A collection of awesome dynamic pinned gists for GitHub. |
 
 ### Updated in the last 6 months
 
@@ -728,7 +723,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet) | 60.8k | 2y ago | 507 | A list of cool features of Git and GitHub. |
 | [Dev Env](https://github.com/jondot/awesome-devenv) | 3.4k | 2y ago | 147 | A curated list of awesome tools, resources and workflow tips making an awesome development environment. |
 | [Git Add-ons](https://github.com/stevemao/awesome-git-addons) | 2.2k | 2y ago | 135 | :sunglasses: A curated list of add-ons that extend/enhance the git CLI. |
-| [GitHub](https://github.com/phillipadsmith/awesome-github) | 978 | 2y ago | 107 | A curated list of GitHub's awesomeness. |
+| [GitHub](https://github.com/phillipadsmith/awesome-github) | 979 | 2y ago | 107 | A curated list of GitHub's awesomeness. |
 | [GitHub Actions](https://github.com/sdras/awesome-actions) | 28.5k | 2y ago | 1,266 | A curated list of awesome actions to use on GitHub. |
 | [Hyper](https://github.com/bnb/awesome-hyper) | 11.0k | 4y ago | 790 | 🖥 Delightful Hyper plugins, themes, and resources. |
 | [Shell](https://github.com/alebcay/awesome-shell) | 38.1k | 1y ago | 671 | A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php. |
@@ -769,22 +764,22 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [MySQL](https://github.com/shlomi-noach/awesome-mysql) `Python` | 2.6k | 5d ago | 279 | A curated list of awesome MySQL software, libraries, tools and resources. |
-| [PocketBase](https://github.com/benallfree/awesome-pocketbase) | 1.2k | 3d ago | 142 | A collection of PocketBase community resources. |
-| [PostgreSQL](https://github.com/dhamaniasad/awesome-postgres) | 12.2k | 5d ago | 801 | A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql. |
+| [MySQL](https://github.com/shlomi-noach/awesome-mysql) `Python` | 2.6k | 6d ago | 279 | A curated list of awesome MySQL software, libraries, tools and resources. |
+| [PocketBase](https://github.com/benallfree/awesome-pocketbase) | 1.2k | 4d ago | 142 | A collection of PocketBase community resources. |
+| [PostgreSQL](https://github.com/dhamaniasad/awesome-postgres) | 12.2k | 6d ago | 801 | A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [MongoDB](https://github.com/ramnes/awesome-mongodb) | 2.7k | 1mo ago | 230 | :leaves: A curated list of awesome MongoDB resources, libraries, tools and applications. |
-| [Supabase](https://github.com/lyqht/awesome-supabase) | 489 | 12d ago | 51 | Official awesome-list of Supabase Starters & Resources ⚡️. |
+| [Supabase](https://github.com/lyqht/awesome-supabase) | 489 | 13d ago | 51 | Official awesome-list of Supabase Starters & Resources ⚡️. |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
 | [Database Tools](https://github.com/mgramin/awesome-db-tools) | 5.4k | 2mo ago | 372 | Everything that makes working with databases easier. |
+| [MongoDB](https://github.com/ramnes/awesome-mongodb) | 2.7k | 1mo ago | 230 | :leaves: A curated list of awesome MongoDB resources, libraries, tools and applications. |
 
 ### Updated in the last year
 
@@ -818,15 +813,15 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [FFmpeg](https://github.com/transitive-bullshit/awesome-ffmpeg) | 1.2k | 6d ago | 44 | 👻 A curated list of awesome FFmpeg resources. |
-| [Fonts](https://github.com/brabadu/awesome-fonts) | 2.1k | 4d ago | 186 | Curated list of fonts and everything. |
-| [Pixel Art](https://github.com/Siilwyn/awesome-pixel-art) | 1.3k | 3d ago | 61 | Curated list of everything awesome around pixel art. |
+| [FFmpeg](https://github.com/transitive-bullshit/awesome-ffmpeg) | 1.2k | 7d ago | 44 | 👻 A curated list of awesome FFmpeg resources. |
+| [Fonts](https://github.com/brabadu/awesome-fonts) | 2.1k | 5d ago | 186 | Curated list of fonts and everything. |
+| [Pixel Art](https://github.com/Siilwyn/awesome-pixel-art) | 1.3k | 4d ago | 61 | Curated list of everything awesome around pixel art. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [VLC](https://github.com/mfkl/awesome-vlc) | 316 | 24d ago | 30 | 👻 A curated list of awesome VLC and LibVLC resources. |
+| [VLC](https://github.com/mfkl/awesome-vlc) | 316 | 25d ago | 30 | 👻 A curated list of awesome VLC and LibVLC resources. |
 
 ### Updated in the last 6 months
 
@@ -864,22 +859,22 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Programming for Kids](https://github.com/HollyAdele/awesome-programming-for-kids) | 1.2k | 4d ago | 49 | A curated list of resources for teaching kids programming. |
+| [Certificates](https://github.com/PanXProject/awesome-certificates) `HTML` | 6.1k | today | 293 | Curated list of 20,000+ hours and 200+ free courses with certificates in IT, CS, Design and Business. |
+| [Programming for Kids](https://github.com/HollyAdele/awesome-programming-for-kids) | 1.2k | 5d ago | 49 | A curated list of resources for teaching kids programming. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Certificates](https://github.com/PanXProject/awesome-certificates) `HTML` | 6.1k | 11d ago | 291 | Curated list of 20,000+ hours and 200+ free courses with certificates in IT, CS, Design and Business. |
-| [Product Management](https://github.com/dend/awesome-product-management) `CSS` | 2.5k | 29d ago | 52 | 🚀 A curated list of awesome resources for product/program managers to learn and grow. |
-| [Roadmaps](https://github.com/liuchong/awesome-roadmaps) | 7.5k | 15d ago | 105 | A curated list of roadmaps. |
-| [STEAM](https://github.com/RahulBirCodes/awesome-steam) | 291 | 14d ago | 196 | An awesome list of resources for specific science, technology, engineering, art, and math (STEAM) classes that students and teachers can use to supplement their learning. |
+| [Product Management](https://github.com/dend/awesome-product-management) `CSS` | 2.5k | 1mo ago | 52 | 🚀 A curated list of awesome resources for product/program managers to learn and grow. |
+| [Roadmaps](https://github.com/liuchong/awesome-roadmaps) | 7.5k | 16d ago | 105 | A curated list of roadmaps. |
+| [STEAM](https://github.com/RahulBirCodes/awesome-steam) | 291 | 15d ago | 196 | An awesome list of resources for specific science, technology, engineering, art, and math (STEAM) classes that students and teachers can use to supplement their learning. |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Hackathon](https://github.com/dribdat/awesome-hackathon) | 320 | 1mo ago | 83 | Platforms, tools, and guides for critical organizers 🌆. |
+| [Hackathon](https://github.com/dribdat/awesome-hackathon) | 320 | 2mo ago | 83 | Platforms, tools, and guides for critical organizers 🌆. |
 | [Learn to Program](https://github.com/karlhorky/learn-to-program) | 5.0k | 2mo ago | 99 | Educational resources to learn to program (Foundation in Web Development). |
 | [Speaking](https://github.com/matteofigus/awesome-speaking) | 2.0k | 2mo ago | 84 | Resources about public speaking. |
 | [YouTubers](https://github.com/JoseDeFreitas/awesome-youtubers) `Markdown` | 8.0k | 1mo ago | 726 | An awesome list of awesome YouTubers that teach about technology. Tutorials about web development, computer science, machine learning, game development, cybersecurity, and more. |
@@ -898,7 +893,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [CLI Workshoppers](https://github.com/therebelrobot/awesome-workshopper) | 2.3k | 5y ago | 38 | A list of CLI workshopper/adventure tutorials for various things. Inspired by awesome. |
 | [Computer History](https://github.com/watson/awesome-computer-history) | 3.0k | 3y ago | 172 | An Awesome List of computer history videos, documentaries and related folklore. |
 | [Educational Games](https://github.com/yrgo/awesome-educational-games) | 1.2k | 2y ago | 74 | A curated list of awesome educational games to learn editors, languages, programming, etc. |
-| [Tech Videos](https://github.com/lucasviola/awesome-tech-videos) | 849 | 9y ago | 124 | :tv: A curated list of tech conferences from youtube, vimeo, etc for us to get inspired ;). |
+| [Tech Videos](https://github.com/lucasviola/awesome-tech-videos) | 849 | 10y ago | 124 | :tv: A curated list of tech conferences from youtube, vimeo, etc for us to get inspired ;). |
 
 ## Security
 
@@ -906,19 +901,18 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Android Security](https://github.com/ashishb/android-security-awesome) `Makefile` | 9.9k | today | 476 | A collection of android security related resources. |
-| [Annual Security Reports](https://github.com/jacobdjwilson/awesome-annual-security-reports) | 1.3k | 3d ago | 5,475 | A curated list of annual cyber security reports. |
-| [Cyber Security University](https://github.com/brootware/awesome-cyber-security-university) | 3.9k | 4d ago | 236 | 🎓 Because Education should be free. Contributions welcome! 🕵️. |
-| [Suricata](https://github.com/satta/awesome-suricata) | 254 | today | 76 | A curated list of awesome things related to Suricata. |
+| [Android Security](https://github.com/ashishb/android-security-awesome) `Makefile` | 9.9k | 1d ago | 476 | A collection of android security related resources. |
+| [Annual Security Reports](https://github.com/jacobdjwilson/awesome-annual-security-reports) | 1.3k | 4d ago | 5,475 | A curated list of annual cyber security reports. |
+| [Cyber Security University](https://github.com/brootware/awesome-cyber-security-university) | 3.9k | 5d ago | 236 | 🎓 Because Education should be free. Contributions welcome! 🕵️. |
+| [Suricata](https://github.com/satta/awesome-suricata) | 254 | 1d ago | 76 | A curated list of awesome things related to Suricata. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Application Security](https://github.com/paragonie/awesome-appsec) `PHP` | 7.2k | 11d ago | 138 | A curated list of resources for learning about application security. |
-| [Detection Engineering](https://github.com/infosecB/awesome-detection-engineering) | 1.4k | 13d ago | 177 | Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization. |
-| [Incident Response](https://github.com/meirwah/awesome-incident-response) | 9.6k | 10d ago | 538 | A curated list of tools for incident response. |
-| [Password Cracking](https://github.com/n0kovo/awesome-password-cracking) | 1.2k | 25d ago | 77 | A curated list of awesome tools, research, papers and other projects related to password cracking and password security. |
+| [Detection Engineering](https://github.com/infosecB/awesome-detection-engineering) | 1.4k | 14d ago | 177 | Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization. |
+| [Incident Response](https://github.com/meirwah/awesome-incident-response) | 9.6k | 11d ago | 538 | A curated list of tools for incident response. |
+| [Password Cracking](https://github.com/n0kovo/awesome-password-cracking) | 1.2k | 26d ago | 77 | A curated list of awesome tools, research, papers and other projects related to password cracking and password security. |
 
 ### Updated in the last 6 months
 
@@ -961,19 +955,25 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [GDPR](https://github.com/bakke92/awesome-gdpr) | | | | Regulation on data protection and privacy for all individuals within EU. |
 | [Prompt Injection](https://github.com/FonduAI/awesome-prompt-injection) | | | | A type of vulnerability that specifically targets machine learning models. |
 
+### Archived
+
+| Repository | Stars | Last Push | Commits | Description |
+|:---|---:|:---:|---:|:---|
+| [~~Application Security~~](https://github.com/paragonie/awesome-appsec) `PHP` | 7.2k | 12d ago | 138 | A curated list of resources for learning about application security. |
+
 ## Content Management Systems
 
 ### Updated this week
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Plone](https://github.com/collective/awesome-plone) | 78 | 2d ago | 113 | Add-ons and resources for the CMS Plone. |
+| [Plone](https://github.com/collective/awesome-plone) | 78 | 3d ago | 113 | Add-ons and resources for the CMS Plone. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Silverstripe CMS](https://github.com/wernerkrauss/awesome-silverstripe-cms) `Shell` | 56 | 17d ago | 70 | Useful resources for Silverstripe CMS and framework. |
+| [Silverstripe CMS](https://github.com/wernerkrauss/awesome-silverstripe-cms) `Shell` | 56 | 18d ago | 70 | Useful resources for Silverstripe CMS and framework. |
 
 ### Updated in the last 6 months
 
@@ -1005,21 +1005,16 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Electronics](https://github.com/kitspace/awesome-electronics) | 8.4k | 6d ago | 210 | A curated list of awesome resources for Electronic Engineers and hobbyists. |
-| [Internet of Things](https://github.com/HQarroum/awesome-iot) | 4.6k | today | 370 | 🤖 A curated list of awesome Internet of Things projects and resources. |
-| [Open Hardware](https://github.com/delftopenhardware/awesome-open-hardware) | 1.1k | 6d ago | 105 | 🛠Helpful items for making open source hardware projects. |
-
-### Updated this month
-
-| Repository | Stars | Last Push | Commits | Description |
-|:---|---:|:---:|---:|:---|
-| [LIDAR](https://github.com/szenergy/awesome-lidar) | 1.4k | 1mo ago | 121 | 😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators. |
+| [Electronics](https://github.com/kitspace/awesome-electronics) | 8.4k | 7d ago | 210 | A curated list of awesome resources for Electronic Engineers and hobbyists. |
+| [Internet of Things](https://github.com/HQarroum/awesome-iot) | 4.6k | 1d ago | 370 | 🤖 A curated list of awesome Internet of Things projects and resources. |
+| [Open Hardware](https://github.com/delftopenhardware/awesome-open-hardware) | 1.1k | 7d ago | 105 | 🛠Helpful items for making open source hardware projects. |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [ADS-B](https://github.com/rickstaa/awesome-adsb) `HTML` | 406 | 1mo ago | 85 | 📡 A curated list of awesome ADS-B tools, projects, images, resources and other shiny things. |
+| [ADS-B](https://github.com/rickstaa/awesome-adsb) `HTML` | 407 | 1mo ago | 85 | 📡 A curated list of awesome ADS-B tools, projects, images, resources and other shiny things. |
+| [LIDAR](https://github.com/szenergy/awesome-lidar) | 1.4k | 1mo ago | 121 | 😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators. |
 
 ### Updated in the last year
 
@@ -1049,13 +1044,8 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
 | [Billing](https://github.com/kdeldycke/awesome-billing) | 1.4k | today | 560 | 💰 Billing & Payments knowledge for cloud platforms. |
-| [Engineering Team Management](https://github.com/kdeldycke/awesome-engineering-team-management) | 2.6k | 2d ago | 738 | 👔 How to transition from software development to engineering management. |
-
-### Updated this month
-
-| Repository | Stars | Last Push | Commits | Description |
-|:---|---:|:---:|---:|:---|
-| [Developer-First Products](https://github.com/agamm/awesome-developer-first) | 1.9k | 27d ago | 321 | A curated list of awesome developer-first tools products. |
+| [Developer-First Products](https://github.com/agamm/awesome-developer-first) | 1.9k | today | 322 | A curated list of awesome developer-first tools products. |
+| [Engineering Team Management](https://github.com/kdeldycke/awesome-engineering-team-management) | 2.6k | 3d ago | 738 | 👔 How to transition from software development to engineering management. |
 
 ### Updated in the last 6 months
 
@@ -1089,7 +1079,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 |:---|---:|:---:|---:|:---|
 | [Creative Technology](https://github.com/j0hnm4r5/awesome-creative-technology) `TypeScript` | 691 | 5mo ago | 498 | Curated list of Creative Technology groups, companies, studios, collectives, etc. |
 | [Niche Job Boards](https://github.com/tramcar/awesome-job-boards) | 1.9k | 4mo ago | 570 |  |
-| [Remote Jobs](https://github.com/lukasz-madon/awesome-remote-job) | 52.9k | 2mo ago | 1,218 | A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python. |
+| [Remote Jobs](https://github.com/lukasz-madon/awesome-remote-job) | 54.6k | 2mo ago | 1,218 | A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python. |
 | [Slack](https://github.com/matiassingers/awesome-slack) | 897 | 3mo ago | 100 | A curated list of awesome Slack related things. |
 
 ### Updated more than a year ago
@@ -1106,7 +1096,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Real-Time Communications](https://github.com/rtckit/awesome-rtc) | 500 | 18d ago | 103 | :satellite: A curated list of awesome Real Time Communications resources. |
+| [Real-Time Communications](https://github.com/rtckit/awesome-rtc) | 500 | 19d ago | 103 | :satellite: A curated list of awesome Real Time Communications resources. |
 
 ### Updated in the last year
 
@@ -1128,20 +1118,20 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Tor](https://github.com/polycarbohydrate/awesome-tor) | 145 | today | 245 | An awesome list all about Tor (The Onion Router). |
+| [Tor](https://github.com/polycarbohydrate/awesome-tor) | 146 | today | 246 | An awesome list all about Tor (The Onion Router). |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Bitcoin](https://github.com/igorbarinov/awesome-bitcoin) | 1.4k | 8d ago | 228 | A curated list of bitcoin services and tools for software developers. |
+| [Bitcoin](https://github.com/igorbarinov/awesome-bitcoin) | 1.4k | 9d ago | 228 | A curated list of bitcoin services and tools for software developers. |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
 | [ATProto](https://github.com/atblueprints/awesome-atproto) | 85 | 2mo ago | 31 | A curated list of awesome AT Protocol resources. |
-| [Mastodon](https://github.com/hyperupcall/awesome-mastodon) `Markdown` | 65 | 3mo ago | 250 | Curated list of awesome Mastodon-related stuff! |
+| [Mastodon](https://github.com/hyperupcall/awesome-mastodon) `Markdown` | 66 | 3mo ago | 250 | Curated list of awesome Mastodon-related stuff! |
 
 ### Updated in the last year
 
@@ -1177,17 +1167,17 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Digital History](https://github.com/maehr/awesome-digital-history) `JavaScript` | 372 | 1d ago | 218 | Find primary sources online and learn how to research history digitally. |
-| [Digital Humanities](https://github.com/dh-tech/awesome-digital-humanities) `SCSS` | 439 | 2d ago | 145 | Software for humanities scholars using quantitative or computational methods. |
-| [Lucid Dreams](https://github.com/IAmCoder/awesome-lucid-dreams) | 181 | 4d ago | 106 | A curated list of lucid dreaming apps, devices, research studies, books, communities, podcasts, games and techniques. |
-| [Neuroimaging](https://github.com/NPACore/awesome-neuroimaging) `Makefile` | 54 | 3d ago | 39 | Exploring, organizing, and analysing neuroimages (MR focus). |
-| [Transgender](https://github.com/cvyl/awesome-transgender) | 106 | 5d ago | 44 | A list of LGBTQ+ resources focussed on transgender individuals. |
+| [Digital History](https://github.com/maehr/awesome-digital-history) `JavaScript` | 373 | 2d ago | 218 | Find primary sources online and learn how to research history digitally. |
+| [Digital Humanities](https://github.com/dh-tech/awesome-digital-humanities) `SCSS` | 439 | 3d ago | 145 | Software for humanities scholars using quantitative or computational methods. |
+| [Lucid Dreams](https://github.com/IAmCoder/awesome-lucid-dreams) | 181 | 5d ago | 106 | A curated list of lucid dreaming apps, devices, research studies, books, communities, podcasts, games and techniques. |
+| [Neuroimaging](https://github.com/NPACore/awesome-neuroimaging) `Makefile` | 54 | 4d ago | 39 | Exploring, organizing, and analysing neuroimages (MR focus). |
+| [Transgender](https://github.com/cvyl/awesome-transgender) | 106 | 6d ago | 44 | A list of LGBTQ+ resources focussed on transgender individuals. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Healthcare](https://github.com/kakoni/awesome-healthcare) | 4.1k | 25d ago | 271 | Curated list of awesome open source healthcare software, libraries, tools and resources. |
+| [Healthcare](https://github.com/kakoni/awesome-healthcare) | 4.1k | 26d ago | 271 | Curated list of awesome open source healthcare software, libraries, tools and resources. |
 
 ### Updated in the last 6 months
 
@@ -1226,23 +1216,23 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Appium](https://github.com/SrinivasanTarget/awesome-appium) | 464 | 3d ago | 138 | A curated list of delightful Appium resources. |
-| [Gatling](https://github.com/aliesbelik/awesome-gatling) | 80 | 2d ago | 109 | A collection of resources covering different aspects of Gatling load testing tool usage. |
-| [JMeter](https://github.com/aliesbelik/awesome-jmeter) `HTML` | 811 | 2d ago | 348 | A collection of resources covering different aspects of JMeter usage. |
-| [k6](https://github.com/grafana/awesome-k6) | 787 | 2d ago | 126 | A curated list of awesome tools, content and projects using k6. |
-| [Testing](https://github.com/TheJambo/awesome-testing) | 2.4k | today | 495 | A curated list of testing resources. |
+| [Appium](https://github.com/SrinivasanTarget/awesome-appium) | 464 | today | 143 | A curated list of delightful Appium resources. |
+| [Gatling](https://github.com/aliesbelik/awesome-gatling) | 80 | 3d ago | 109 | A collection of resources covering different aspects of Gatling load testing tool usage. |
+| [JMeter](https://github.com/aliesbelik/awesome-jmeter) `HTML` | 811 | 3d ago | 348 | A collection of resources covering different aspects of JMeter usage. |
+| [k6](https://github.com/grafana/awesome-k6) | 787 | 3d ago | 126 | A curated list of awesome tools, content and projects using k6. |
+| [Testing](https://github.com/TheJambo/awesome-testing) | 2.4k | today | 498 | A curated list of testing resources. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Playwright](https://github.com/mxschmitt/awesome-playwright) | 1.6k | 20d ago | 118 | A curated list of awesome tools, utils and projects using Playwright. |
+| [Playwright](https://github.com/mxschmitt/awesome-playwright) | 1.6k | 21d ago | 118 | A curated list of awesome tools, utils and projects using Playwright. |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [CodeRabbit](https://github.com/coderabbitai/awesome-coderabbit) | 616 | 2mo ago | 56 | Official awesome-list of CodeRabbit Starters & Resources ⚡️. |
+| [CodeRabbit](https://github.com/coderabbitai/awesome-coderabbit) | 614 | 2mo ago | 56 | Official awesome-list of CodeRabbit Starters & Resources ⚡️. |
 | [Selenium](https://github.com/christian-bromann/awesome-selenium) | 1.1k | 2mo ago | 93 | A curated list of delightful Selenium resources. |
 | [Visual Regression Testing](https://github.com/mojoaxel/awesome-regression-testing) | 2.4k | 2mo ago | 136 | 🕶️ A curated list of resources around the topic: visual regression testing. |
 
@@ -1265,52 +1255,52 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
 | [Agriculture](https://github.com/brycejohnston/awesome-agriculture) | 1.9k | today | 167 | Open source technology for agriculture, farming, and gardening. |
-| [Amazon Sellers](https://github.com/ScaleLeap/awesome-amazon-seller) `TypeScript` | 472 | today | 93 | A curated list of tools and resources for Amazon sellers. |
-| [Ansible](https://github.com/ansible-community/awesome-ansible) | 2.0k | 2d ago | 163 | Awesome Ansible List. |
-| [Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics) | 4.4k | today | 276 | A curated list of awesome Bioinformatics libraries and software. |
-| [Cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics) | 899 | 4d ago | 142 | A curated list of Cheminformatics libraries and software. |
-| [Claude Code](https://github.com/hesreallyhim/awesome-claude-code) `Python` | 59.5k | today | 2,583 | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins. |
-| [Discounts for Student Developers](https://github.com/AchoArnold/discount-for-student-dev) | 3.4k | 5d ago | 370 | This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerings for developers who are students. |
-| [Falsehood](https://github.com/kdeldycke/awesome-falsehood) | 27.9k | 2d ago | 607 | 😱 Falsehoods Programmers Believe in. |
-| [Food](https://github.com/jzarca01/awesome-food) | 255 | 5d ago | 56 | A curated list of food related projects on Github. |
-| [Free for Developers](https://github.com/ripienaar/free-for-dev) `HTML` | 145.0k | today | 7,826 | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev. |
-| [Gemini CLI](https://github.com/Piebald-AI/awesome-gemini-cli) | 729 | today | 559 | A curated list of awesome tools, extensions, and resources for Gemini CLI. |
-| [GeoJSON](https://github.com/tmcw/awesome-geojson) | 2.6k | 2d ago | 182 | GeoJSON utilities that will make your life easier. |
-| [GraphQL](https://github.com/chentsulin/awesome-graphql) | 15.2k | 1d ago | 1,292 | Awesome list of GraphQL. |
-| [Jupyter](https://github.com/markusschanta/awesome-jupyter) | 4.7k | 1d ago | 244 | A curated list of awesome Jupyter projects, libraries and resources. |
-| [Open Source Supporters](https://github.com/zachflower/awesome-open-source-supporters) | 702 | 6d ago | 110 | ⭐️ A curated list of companies that offer their services for free to Open Source projects. |
-| [Self Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 343.9k | today | 7,164 | A list of Free Software network services and web applications which can be hosted on your own servers. |
-| [Speakers](https://github.com/karlhorky/awesome-speakers) `HTML` | 776 | 6d ago | 594 | Awesome speakers in the programming and design communities. |
-| [Steam Deck](https://github.com/airscripts/awesome-steam-deck) `TypeScript` | 780 | 1d ago | 104 | A curated list of awesome Steam Deck software, resources and more. |
-| [Transit](https://github.com/MobilityData/awesome-transit) | 1.9k | 3d ago | 758 | Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam_locomotive:. |
-| [Web Monetization](https://github.com/thomasbnt/awesome-web-monetization) | 360 | 1d ago | 181 | 🕶️ Stuffs about Web Monetization. Packages, articles, documentation links and others tools. |
+| [Amazon Sellers](https://github.com/ScaleLeap/awesome-amazon-seller) `TypeScript` | 472 | 1d ago | 93 | A curated list of tools and resources for Amazon sellers. |
+| [Ansible](https://github.com/ansible-community/awesome-ansible) | 2.0k | today | 166 | Awesome Ansible List. |
+| [Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics) | 4.4k | 1d ago | 276 | A curated list of awesome Bioinformatics libraries and software. |
+| [Cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics) | 898 | 5d ago | 142 | A curated list of Cheminformatics libraries and software. |
+| [Claude Code](https://github.com/hesreallyhim/awesome-claude-code) `Python` | 59.6k | today | 2,591 | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins. |
+| [Discounts for Student Developers](https://github.com/AchoArnold/discount-for-student-dev) | 3.4k | 6d ago | 370 | This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerings for developers who are students. |
+| [Falsehood](https://github.com/kdeldycke/awesome-falsehood) | 27.9k | 3d ago | 607 | 😱 Falsehoods Programmers Believe in. |
+| [Food](https://github.com/jzarca01/awesome-food) | 255 | today | 58 | A curated list of food related projects on Github. |
+| [Free for Developers](https://github.com/ripienaar/free-for-dev) `HTML` | 145.1k | today | 7,843 | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev. |
+| [Gemini CLI](https://github.com/Piebald-AI/awesome-gemini-cli) | 728 | 1d ago | 559 | A curated list of awesome tools, extensions, and resources for Gemini CLI. |
+| [GeoJSON](https://github.com/tmcw/awesome-geojson) | 2.6k | 3d ago | 182 | GeoJSON utilities that will make your life easier. |
+| [GraphQL](https://github.com/chentsulin/awesome-graphql) | 15.2k | 2d ago | 1,292 | Awesome list of GraphQL. |
+| [Jupyter](https://github.com/markusschanta/awesome-jupyter) | 4.7k | 2d ago | 244 | A curated list of awesome Jupyter projects, libraries and resources. |
+| [Open Source Supporters](https://github.com/zachflower/awesome-open-source-supporters) | 702 | 7d ago | 110 | ⭐️ A curated list of companies that offer their services for free to Open Source projects. |
+| [Self Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 344.2k | 1d ago | 7,164 | A list of Free Software network services and web applications which can be hosted on your own servers. |
+| [Speakers](https://github.com/karlhorky/awesome-speakers) `HTML` | 776 | 7d ago | 594 | Awesome speakers in the programming and design communities. |
+| [Steam Deck](https://github.com/airscripts/awesome-steam-deck) `TypeScript` | 781 | today | 104 | A curated list of awesome Steam Deck software, resources and more. |
+| [Transit](https://github.com/MobilityData/awesome-transit) | 1.9k | 4d ago | 758 | Community list of transit APIs, apps, datasets, research, and software :bus::star2::train::star2::steam_locomotive:. |
+| [Web Monetization](https://github.com/thomasbnt/awesome-web-monetization) | 360 | today | 183 | 🕶️ Stuffs about Web Monetization. Packages, articles, documentation links and others tools. |
 
 ### Updated this month
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
-| [Beginner-Friendly Projects](https://github.com/MunGell/awesome-for-beginners) | 92.2k | 12d ago | 1,037 | A list of awesome beginners-friendly projects. |
-| [ChatGPT](https://github.com/sindresorhus/awesome-chatgpt) | 6.5k | 21d ago | 87 | 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS]. |
-| [Computational Biology](https://github.com/inoue0426/awesome-computational-biology) `Python` | 162 | 14d ago | 512 | Awesome list of computational biology. |
-| [Cytodata](https://github.com/cytodata/awesome-cytodata) `TypeScript` | 99 | 24d ago | 65 | A curated list of awesome cytodata resources https://www.cytodata.org/awesome-cytodata/. |
-| [GitHub Wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) | 502 | 8d ago | 183 | :neckbeard: Awesome list GitHub Wikis. |
-| [LaTeX](https://github.com/egeerardyn/awesome-LaTeX) | 1.7k | 16d ago | 312 | Curated list of LaTeX awesomeness. |
-| [Naming](https://github.com/gruhn/awesome-naming) | 1.5k | 14d ago | 106 | A curated list for when naming things is done right. |
-| [Readme](https://github.com/matiassingers/awesome-readme) | 21.8k | 13d ago | 439 | A curated list of awesome READMEs. |
-| [Research Tools](https://github.com/emptymalei/awesome-research) | 2.8k | 20d ago | 223 | :seedling: a curated list of tools to help you with your research/life; I built a front end around this repo, please use the link below [I also maintain all the contents using the following website]. |
-| [REST](https://github.com/marmelab/awesome-rest) | 3.9k | 13d ago | 291 | A collaborative list of great resources about RESTful API architecture, development, test, and performance. |
-| [SAP Commerce](https://github.com/eminyagiz42/awesome-sap-commerce) | 58 | 26d ago | 68 | A curated list of delightful SAP Commerce resources. |
-| [Steam](https://github.com/scholtzm/awesome-steam) | 576 | 14d ago | 64 | 😎 A curated list of packages and resources regarding Steam development. |
-| [Tech Ethics](https://github.com/sampart/awesome-tech-ethics) | 55 | 19d ago | 67 | Awesome list of resources for reducing the potential negative effects of technology on society, primarily focussed on what tech workers themselves can do. |
-| [Urban & Regional Planning](https://github.com/APA-Technology-Division/urban-and-regional-planning-resources) | 376 | 11d ago | 548 | Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️. |
-| [WebXR](https://github.com/msub2/awesome-webxr) | 287 | 10d ago | 176 | All things WebXR. |
+| [Beginner-Friendly Projects](https://github.com/MunGell/awesome-for-beginners) | 92.2k | 13d ago | 1,037 | A list of awesome beginners-friendly projects. |
+| [ChatGPT](https://github.com/sindresorhus/awesome-chatgpt) | 6.5k | 22d ago | 87 | 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI [SUBMISSIONS ARE TEMPORARILY PAUSED BECAUSE OF TOO MANY LOW QUALITY SUBMISSIONS]. |
+| [Computational Biology](https://github.com/inoue0426/awesome-computational-biology) `Python` | 162 | 15d ago | 512 | Awesome list of computational biology. |
+| [Cytodata](https://github.com/cytodata/awesome-cytodata) `TypeScript` | 99 | 25d ago | 65 | A curated list of awesome cytodata resources https://www.cytodata.org/awesome-cytodata/. |
+| [GitHub Wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) | 502 | 9d ago | 183 | :neckbeard: Awesome list GitHub Wikis. |
+| [LaTeX](https://github.com/egeerardyn/awesome-LaTeX) | 1.7k | 17d ago | 312 | Curated list of LaTeX awesomeness. |
+| [Naming](https://github.com/gruhn/awesome-naming) | 1.5k | 15d ago | 106 | A curated list for when naming things is done right. |
+| [Readme](https://github.com/matiassingers/awesome-readme) | 21.8k | 14d ago | 439 | A curated list of awesome READMEs. |
+| [Research Tools](https://github.com/emptymalei/awesome-research) | 2.8k | 21d ago | 223 | :seedling: a curated list of tools to help you with your research/life; I built a front end around this repo, please use the link below [I also maintain all the contents using the following website]. |
+| [REST](https://github.com/marmelab/awesome-rest) | 3.9k | 14d ago | 291 | A collaborative list of great resources about RESTful API architecture, development, test, and performance. |
+| [SAP Commerce](https://github.com/eminyagiz42/awesome-sap-commerce) | 58 | 27d ago | 68 | A curated list of delightful SAP Commerce resources. |
+| [Steam](https://github.com/scholtzm/awesome-steam) | 576 | 15d ago | 64 | 😎 A curated list of packages and resources regarding Steam development. |
+| [Tech Ethics](https://github.com/sampart/awesome-tech-ethics) | 55 | 20d ago | 67 | Awesome list of resources for reducing the potential negative effects of technology on society, primarily focussed on what tech workers themselves can do. |
+| [Urban & Regional Planning](https://github.com/APA-Technology-Division/urban-and-regional-planning-resources) | 376 | 12d ago | 548 | Community list of data & technology resources concerning the built environment and communities. 🏙️🌳🚌🚦🗺️. |
+| [WebXR](https://github.com/msub2/awesome-webxr) | 287 | 11d ago | 176 | All things WebXR. |
 
 ### Updated in the last 6 months
 
 | Repository | Stars | Last Push | Commits | Description |
 |:---|---:|:---:|---:|:---|
 | [Astrophotography](https://github.com/lunohodov/awesome-astrophotography) | 169 | 1mo ago | 152 | A curated list of resources related to astrophotography. |
-| [Awesome](https://github.com/sindresorhus/awesome) | 548.7k | 3mo ago | 1,209 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]. |
+| [Awesome](https://github.com/sindresorhus/awesome) | 549.2k | 3mo ago | 1,209 | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]. |
 | [Biological Image Analysis](https://github.com/hallvaaw/awesome-biological-image-analysis) | 201 | 3mo ago | 145 | A curated list of software, tools, pipelines, plugins etc. for image analysis related to biological questions. |
 | [Biological Visualizations](https://github.com/keller-mark/awesome-biological-visualizations) | 253 | 4mo ago | 83 | A list of web-based interactive biological data visualizations. |
 | [Board Games](https://github.com/edm00se/awesome-board-games) `JavaScript` | 397 | 3mo ago | 870 | A curated list of awesome and exceptional board games. Please contribute! |
@@ -1319,7 +1309,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [Computational Geometry](https://github.com/atkirtland/awesome-computational-geometry) | 140 | 2mo ago | 14 | A curated list of awesome computational geometry visualizations, frameworks, and resources. |
 | [Connectivity Data and Reports](https://github.com/stevesong/awesome-connectivity-info) | 166 | 1mo ago | 244 | Awesome list of connectivity indexes and reports to help you better under who has access to communication infrastructure and on what terms. |
 | [Creative Coding](https://github.com/terkelg/awesome-creative-coding) `HTML` | 15.7k | 4mo ago | 421 | Creative Coding: Generative Art, Data visualization, Interaction Design, Resources. |
-| [CSV](https://github.com/secretGeek/awesomeCSV) `PowerShell` | 962 | 5mo ago | 60 | 🕶️A curated list of awesome tools for dealing with CSV. |
+| [CSV](https://github.com/secretGeek/awesomeCSV) `PowerShell` | 962 | 6mo ago | 60 | 🕶️A curated list of awesome tools for dealing with CSV. |
 | [Dev Fun](https://github.com/mislavcimpersak/awesome-dev-fun) | 664 | 3mo ago | 184 | A curated list of awesome fun libs/packages/languages that have no real purpose but to make a developer chuckle. |
 | [Domain-Driven Design](https://github.com/heynickc/awesome-ddd) | 12.4k | 3mo ago | 497 | A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources. |
 | [Event-Driven Architecture](https://github.com/lutzh/awesome-event-driven-architecture) | 589 | 1mo ago | 55 | A curated list of resources on event-driven architecture. |
@@ -1378,11 +1368,11 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [Credit Modeling](https://github.com/mourarthur/awesome-credit-modeling) | 180 | 2y ago | 75 | A collection of awesome papers, articles and various resources on credit and credit risk modeling. |
 | [Crypto Currency Tools & Algorithms](https://github.com/Zheaoli/awesome-coins) | 4.1k | 3y ago | 198 | ₿ A guide (for humans!) to cryto-currencies and their algos. |
 | [Design and Development Guides](https://github.com/NARKOZ/guides) | 2.4k | 1y ago | 73 | Design and development guides. |
-| [Design Principles](https://github.com/robinstickel/awesome-design-principles) | 789 | 5y ago | 24 | ✨ A curated list of awesome design principles. |
+| [Design Principles](https://github.com/robinstickel/awesome-design-principles) | 790 | 5y ago | 24 | ✨ A curated list of awesome design principles. |
 | [DTrace](https://github.com/xen0l/awesome-dtrace) `Makefile` | 165 | 9y ago | 20 | A curated list of awesome DTrace books, articles, videos, tools and resources. |
 | [Economics](https://github.com/antontarasenko/awesome-economics) | 1.8k | 3y ago | 37 | A curated collection of links for economists. |
-| [For Girls](https://github.com/cristianoliveira/awesome4girls) `Ruby` | 665 | 2y ago | 425 | A curated list of inclusive events/projects/initiatives for women in the tech area. :gift_heart:. |
-| [FOSS Production Apps](https://github.com/DataDaoDe/awesome-foss-apps) | 394 | 2y ago | 29 | A curated list of awesome production grade free and open source software organized by category. |
+| [For Girls](https://github.com/cristianoliveira/awesome4girls) `Ruby` | 666 | 2y ago | 425 | A curated list of inclusive events/projects/initiatives for women in the tech area. :gift_heart:. |
+| [FOSS Production Apps](https://github.com/DataDaoDe/awesome-foss-apps) | 395 | 2y ago | 29 | A curated list of awesome production grade free and open source software organized by category. |
 | [Free Software](https://github.com/johnjago/awesome-free-software) | 3.0k | 1y ago | 243 | Curated list of open-source, free as in freedom software. |
 | [Funny Markov Chains](https://github.com/sublimino/awesome-funny-markov) | 233 | 4y ago | 22 | A curated list of delightfully amusing and facetious Markov chain output. |
 | [Gulp](https://github.com/alferov/awesome-gulp) `JavaScript` | 622 | 4y ago | 161 | :tropical_drink: A curated list of awesome gulp resources, plugins, and boilerplates for a better development workflow automation - http://alferov.github.io/awesome-gulp. |
@@ -1391,7 +1381,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [Ledger](https://github.com/sfischer13/awesome-ledger) | 157 | 4y ago | 50 | :star: Useful resources for the Ledger command-line accounting system. |
 | [Markdown](https://github.com/BubuAnabelas/awesome-markdown) | 969 | 2y ago | 90 | :memo: Delightful Markdown stuff. |
 | [Open Source Maintainers](https://github.com/nayafia/awesome-maintainers) | 1.2k | 5y ago | 133 | Talks, blog posts, and interviews about the experience of being an open source maintainer. |
-| [Pokémon](https://github.com/tobiasbueschel/awesome-pokemon) | 716 | 2y ago | 98 | :video_game: A curated list of awesome Pokémon & Pokémon Go resources, tools and more. |
+| [Pokémon](https://github.com/tobiasbueschel/awesome-pokemon) | 717 | 2y ago | 98 | :video_game: A curated list of awesome Pokémon & Pokémon Go resources, tools and more. |
 | [Prisma](https://github.com/catalinmiron/awesome-prisma) | 663 | 2y ago | 195 | A collection of awesome things regarding Prisma ecosystem. |
 | [Product Design](https://github.com/ttt30ga/awesome-product-design) | 2.8k | 1y ago | 88 | A collection of bookmarks, resources, articles for product designers. |
 | [Prometheus](https://github.com/roaldnefs/awesome-prometheus) | 93 | 2y ago | 116 | A curated list of awesome Prometheus resources, projects and tools. |
@@ -1404,7 +1394,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 | [Stacks](https://github.com/stackshareio/awesome-stacks) `JavaScript` | 4.0k | 2y ago | 424 | A curated list of tech stacks for building different applications & features. |
 | [Theravada](https://github.com/johnjago/awesome-theravada) | 171 | 3y ago | 64 | Curated list of Theravada Buddhist teachings. |
 | [Tools for Activism](https://github.com/drewrwilson/toolsforactivism) | 1.1k | 4y ago | 80 | growing list of digital tools for activism things. |
-| [Uncopyright](https://github.com/johnjago/awesome-uncopyright) | 651 | 2y ago | 98 | Curated list of all things public domain. |
+| [Uncopyright](https://github.com/johnjago/awesome-uncopyright) | 653 | 2y ago | 98 | Curated list of all things public domain. |
 | [Unicode](https://github.com/jagracey/Awesome-Unicode) `JavaScript` | 989 | 4y ago | 41 | :joy: :ok_hand: A curated list of delightful Unicode tidbits, packages and resources. |
 | [Vorpal](https://github.com/vorpaljs/awesome-vorpal) | 146 | 6y ago | 56 | A curated list of delightful Vorpal extensions. |
 | [Web Design](https://github.com/nicolesaidy/awesome-web-design) | 2.8k | 3y ago | 89 | 🎨 A curated list of awesome resources for digital designers. |
@@ -1426,7 +1416,7 @@ A comprehensive collection of curated lists covering programming, platforms, too
 
 This list is generated automatically from the [sindresorhus/awesome](https://github.com/sindresorhus/awesome) source list. Metadata is fetched from the GitHub API and refreshed daily.
 
-Last generated on 2026-12-07 06:30 UTC.
+Last generated on 2026-12-08 06:21 UTC.
 
 ## Contributing
 
